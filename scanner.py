@@ -99,3 +99,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+# TODO: Review regex patterns - are they too strict or too permissive?
